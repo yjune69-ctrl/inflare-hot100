@@ -1,0 +1,8 @@
+{
+  "name": "Remix: InFlare HOT100",
+  "description": "전 세계 인플루언서 100위 랭킹과 GIE 글로벌 엑스포, 시상식 공식 웹사이트",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
