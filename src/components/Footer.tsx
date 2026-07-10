@@ -55,8 +55,9 @@ export default function Footer() {
           {/* Contact & Legal */}
           <div>
             <h3 className="text-white text-xs font-bold uppercase tracking-wider mb-4">InFlare Editorial</h3>
-            <p className="text-sm text-zinc-300">서울특별시 강남구 테헤란로 508</p>
-            <p className="text-sm text-zinc-300 mt-1">이메일: partner@inflare-hot100.com</p>
+            <p className="text-sm text-zinc-300">대표이사: 양준영</p>
+            <p className="text-sm text-zinc-300 mt-1">주소: 서울특별시 강남구 봉은사로 137 상원빌딩</p>
+            <p className="text-sm text-zinc-300 mt-1">이메일: yjune69@naver.com</p>
             <p className="text-[11px] text-zinc-500 mt-4 leading-relaxed">
               본 사이트는 InFlare 매거진의 공정 심사를 위해 제공되는 플랫폼형 웹서비스입니다. 무단 데이터 크롤링을 엄격히 제한합니다.
             </p>
